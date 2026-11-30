@@ -11,6 +11,7 @@ services:
     volumes:
       - staticfiles:/opt/ptart/ptart/static/
       - medias:/opt/media
+      - ./docker/puppeteer/puppeteer.conf:/opt/ptart/puppeteer.conf:ro
 
   ptart-nginx:
     image: nginx:bookworm
